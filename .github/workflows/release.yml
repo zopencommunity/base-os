@@ -1,0 +1,9 @@
+name: Release and Publish
+on:
+  push:
+    branches:
+      - main
+jobs:
+  release:
+    uses: zopencommunity/meta/.github/workflows/rpm_release.yml@zopen_rpmbuild
+    secrets: inherit
