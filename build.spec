@@ -1,7 +1,7 @@
 Name:           base-os
 Version:        1.0
 Release:        %(date "+%s")%{?dist}
-Summary:        Base operating system virtual package providing /bin/sh and core OS tools
+Summary:        Base operating system virtual package providing /bin/sh and core OS tools.
 
 License:        Apache-2.0
 BuildArch:      noarch
