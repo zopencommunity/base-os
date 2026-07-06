@@ -5,5 +5,5 @@ on:
       - main
 jobs:
   release:
-    uses: zopencommunity/meta/.github/workflows/rpm_release.yml@zopen_rpmbuild
+    uses: zopencommunity/meta/.github/workflows/rpm_release.yml@main
     secrets: inherit

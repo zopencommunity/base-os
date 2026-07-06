@@ -4,5 +4,5 @@ on:
     types: [opened, synchronize, reopened]
 jobs:
   test:
-    uses: zopencommunity/meta/.github/workflows/rpm_build_and_test.yml@zopen_rpmbuild
+    uses: zopencommunity/meta/.github/workflows/rpm_build_and_test.yml@main
     secrets: inherit
