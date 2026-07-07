@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - main
+  workflow_dispatch:
 jobs:
   release:
     uses: zopencommunity/meta/.github/workflows/rpm_release.yml@main
