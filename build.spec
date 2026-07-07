@@ -233,6 +233,7 @@ Provides: /bin/xargs
 Provides: /bin/xsdosrg
 Provides: /bin/zlsof
 Provides: /bin/zsh
+Provides: /usr/bin/env
 
 %description
 Base operating system package providing the POSIX shell (/bin/sh),
